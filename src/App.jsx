@@ -55,7 +55,7 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-gray-900 selection:bg-blue-600 selection:text-white relative">
+    <div className="min-h-screen bg-white text-gray-900 selection:bg-blue-600 selection:text-white relative overflow-x-hidden">
       {/* Background Decorative Blobs */}
       <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-blue-100/50 rounded-full blur-3xl pointer-events-none -z-10" />
       <div className="absolute top-[1200px] right-1/4 w-[400px] h-[400px] bg-teal-50/70 rounded-full blur-3xl pointer-events-none -z-10" />
